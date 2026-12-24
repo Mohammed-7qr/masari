@@ -1,0 +1,19 @@
+{
+  "name": "مساري — إعداد الجدول الدراسي",
+  "short_name": "مساري",
+  "description": "ارفع خطتك الدراسية PDF واستخرج مقرراتك وولّد جداول مقترحة وفق قيودك — مجانًا وداخل متصفحك.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F9FC",
+  "theme_color": "#17365D",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%232166A5'/%3E%3Cpath d='M12 30c8 0 5.5-12 13.5-12H31' stroke='%23BFE0FF' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='12' cy='30' r='3' fill='%23BFE0FF'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
